@@ -1,0 +1,4 @@
+Model,MSE,MAE,R2
+Heuristic Baseline,2.637,1.424,-0.0
+Ridge (alpha=0.1),0.86,0.775,0.674
+"Random Forest {'max_depth': 3, 'n_estimators': 100}",0.588,0.563,0.777
