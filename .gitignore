@@ -1,0 +1,4 @@
+supply_chain.csv
+__pycache__/
+*.pyc
+.streamlit/
